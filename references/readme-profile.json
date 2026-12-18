@@ -1,0 +1,129 @@
+{
+  "skill_description": "XXD Panel 478｜Broad-Nib Grid Emblem: keeps the photo above and distils its subject and motion into a calligraphic grid emblem on a pale warm flat ground. Hard-edge monochrome flat fills and thick-and-thin broad-nib strokes interweave with a hairline rectangular grid breaking with gaps at the main form, with symmetrical star marks in the top corners. One high-key muted hue from the photo contrasts sharply against the pale ground, calm and restrained, centred symmetrically with wide margins and ample blank space. Inside the arc sit a concrete title and wide-tracked English micro-word, plus a vertical-bar archive code and note above, in any language, Chinese in simplified characters. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-478 or asks for a broad-nib emblem, hairline grid or calligraphic plaque from a photo.",
+  "short_description": "扁笔框格：把照片主体与动势收成单色扁笔主形，嵌进浅暖底上的细线框格徽章",
+  "zh-CN": {
+    "name": "扁笔框格",
+    "tagline": "把照片主体与动势收成单色扁笔主形，嵌进浅暖底上的细线框格徽章。",
+    "look": "上半留着原照片的真实摄影风貌，里面的物件、动作和场景都还是拍摄时的样子。下半换成浅暖平底上的现代书艺网格徽章：照片的主体和动势被概括成扁笔抽象主形，用硬边单色平涂、粗细笔势和等宽细线矩形框格画出来，格线遇到主形就断开留出负空间缝隙，让刚直的格线和柔韧的笔势互相穿插，顶角格里嵌着对称星标；色相跟着照片走，整枚徽章只用同一种高调、含灰的柔和单色，和浅底拉开明度对比，显出温暖、沉静、克制的气息。整体沿中轴对称、重心均衡，收成一小簇落在下半中央一小块里，空白明显多于图文，四周页边距宽，图画和文字都不碰画边，空白处不添任何装饰。弧线中部排着取自照片具体物件、动作或地点的标题，下面配宽距英文微字陪衬，上方格里排着竖线分隔的档案编号和注释，每张另起；文字不限语种，用到中文时一律写简体，不写感悟，像随照片情绪落下的铭牌字，带着凝练的建筑书艺气息。",
+    "traits": [
+      "浅暖平底单色徽章",
+      "扁笔粗细抽象主形",
+      "遇形断线的细线框格",
+      "顶角对称星标",
+      "中央小簇与大面积留白",
+      "铭牌式标题与档案注释"
+    ],
+    "good": [
+      "姿态、轮廓或动势清楚的单个主体：侧脸人像、蜷睡的猫、游过水面的天鹅、风里的衣角",
+      "线条舒展或弧度清楚的植物与器物：陶瓶里的干棕榈叶、干花、拉花咖啡杯、素色陶壶",
+      "结构简洁、光影轮廓清楚的空间与建筑：拱形门洞、浅色卧室窗帘、石拱桥、旋转楼梯",
+      "有重复起伏线条的自然纹理：沙丘脊线、缓坡梯田、水面波纹、层叠山影"
+    ],
+    "poor": [
+      "想保留写实质感、柔和渐变、多种颜色，或把下半仍留成照片的需求",
+      "人物众多、前景杂乱、提炼不出清晰主体与动势的拥挤场景",
+      "想要满版铺满、画得很大、碰触画边，或在空白处加装饰纹样的需求",
+      "想写长段抒情感悟、不要细线框格与星标，或让格线直接压过主形的需求"
+    ]
+  },
+  "en": {
+    "name": "Broad-Nib Grid Emblem",
+    "tagline": "Distils your photo's subject and motion into a monochrome broad-nib form woven into a hairline grid emblem.",
+    "look": "The upper half keeps the photograph as it was taken, with its objects, actions and setting intact. The lower half turns into a modern calligraphic grid emblem on a pale warm flat ground: the photo's subject and motion are distilled into a broad-nib abstract form rendered in hard-edge monochrome flat fills and thick-and-thin strokes alongside a uniform hairline rectangular grid whose lines break with negative-space gaps wherever they meet the form, interweaving rigid and fluid layers, with symmetrical star marks tucked in the top corner cells; the hue follows the photo in a single high-key muted tone contrasting sharply in value against the pale ground, conveying warmth, calm and restraint. The composition holds axial symmetry and balanced centre weight, gathered into a compact cluster on a small central patch of the lower half, with far more blank space than graphics, wide margins all around, nothing touching the edges and no decoration added to the empty ground. Inside the arc's open centre sits a title naming a concrete object, action or place from the photo above a wide-tracked English micro-word as a foil, paired with a vertical-bar-divided archive code and note in an upper cell numbered fresh per image; text may be in any language, in simplified characters when Chinese is used, with no sentimental lines, like plaque lettering following the photo's mood in a distilled architectural calligraphic aesthetic.",
+    "traits": [
+      "Pale warm flat ground emblem",
+      "Broad-nib thick-and-thin strokes",
+      "Broken hairline rectangular grid",
+      "Symmetrical corner star marks",
+      "Compact cluster and wide margins",
+      "Plaque title and archive note"
+    ],
+    "good": [
+      "A single subject with a clear pose, silhouette or motion: a profile portrait, a curled sleeping cat, a gliding swan, a flowing sleeve",
+      "Plants and vessels with crisp curves or stems: a dried palm leaf in clay, a dried flower, latte art in a cup, a plain ceramic pitcher",
+      "Clean architectural forms and quiet interiors: a plaster archway, sheer bedroom curtains, a stone footbridge, a curved staircase",
+      "Natural surfaces with rhythmic flowing lines: sand dune ridges, terraced hills, calm water ripples, layered mountain slopes"
+    ],
+    "poor": [
+      "Requests for photographic realism, soft gradients, multiple colours or a photographic lower half",
+      "Crowded scenes with many people or tangled clutter where no single subject or motion stands out",
+      "Requests for a full-bleed or oversized graphic touching the edges, or extra ornaments in the blank ground",
+      "Requests for sentimental lines, removing the hairline grid and star marks, or running grid lines straight through the main form"
+    ]
+  },
+  "ja": {
+    "name": "平筆の格子紋",
+    "tagline": "写真の主体と動きを単色の平筆フォルムにまとめ、淡く暖かい地の細線格子に組み込みます。",
+    "look": "上半分は撮られたままの写真で、写っている物や動き、場の佇まいがそのまま残ります。下半分は淡く暖かい平らな地に組む現代的な書芸の格子紋になり、写真の主体と動きを平筆の抽象フォルムに要約して、くっきりした単色のべた塗り、太細のある筆致、均一な細線の矩形格子で描き、格子の線は主形と出会う箇所で切れて負空間の隙間を残すことで直線の格子と柔らかな筆勢が交差し、上の両角のマスに対称の星印を収め、色相は写真に沿って変わり、紋全体を明度が高く灰みを含んだ穏やかな単色に揃えて淡い地との明暗差をはっきり出し、温かく静かで節度のある表情にします。中軸で左右対称に重心を釣り合わせ、下半分の真ん中に小さくひとまとまりに収め、余白を絵や文字よりずっと広くとって周囲の縁を大きくあけ、端には何も触れさせず、空白に飾りは足しません。弧の中央に写真の具体的な物・動き・場所から取った題と、その下に字間を広げた小さな英語の添え語を置き、上のマスには縦線で仕切ったアーカイブ番号と注記を毎回新しく入れ、文字の言語は自由、中国語を使うときは簡体字で、感想は書かず、写真の気配に沿う銘板の文字のように凝縮した建築書芸の佇まいにまとめます。",
+    "traits": [
+      "淡く暖かい地の単色紋",
+      "平筆の太細ある抽象形",
+      "主形で切れる細線格子",
+      "上隅の対称な星印",
+      "中央の小塊と広い余白",
+      "銘板風の題とアーカイブ注"
+    ],
+    "good": [
+      "姿勢や輪郭、動きがはっきりした単体：横顔の人物、丸まって眠る猫、水面を進む白鳥、風になびく袖",
+      "曲線や茎の線が際立つ植物や器：素焼きの花瓶の乾いたヤシ葉、ドライフラワー、ラテアートのカップ、無地の陶製ピッチャー",
+      "構造が簡潔で光と影の輪郭が明快な空間や建築：漆喰のアーチ門、薄手のカーテンがかかる寝室、石造りの小橋、らせん階段",
+      "流れるような起伏が連なる自然の表情：砂丘の稜線、緩やかな段々畑、穏やかな水面の波紋、重なる山の斜面"
+    ],
+    "poor": [
+      "写実的な質感、滑らかなグラデーション、多色使い、または下半分も写真のままにしたい場合",
+      "人が大勢写っている、背景が雑然としていて一つの主体や動きを取り出せない場面",
+      "画面いっぱいに大きく描きたい、端に接する構図にしたい、余白に飾りを足したい場合",
+      "抒情的な感想を書きたい、細線格子や星印を省きたい、格子の線を主形の上にそのまま通したい場合"
+    ]
+  },
+  "ko": {
+    "name": "납작펜 격자 휘장",
+    "tagline": "사진 속 주체와 움직임을 단색 납작펜 형태로 요약해 옅고 따뜻한 바탕의 가는 선 격자 휘장에 담습니다.",
+    "look": "위쪽은 찍힌 그대로의 사진이라 그 안의 사물과 움직임, 공간의 분위기가 그대로 남습니다. 아래쪽은 옅고 따뜻한 평면 바탕 위의 현대 서예 격자 휘장으로 바뀌어, 사진의 주체와 동세를 납작펜 추상 주형으로 요약하고, 경계가 또렷한 단색 면칠과 굵고 가는 필세, 굵기가 고른 가는 선 직사각 격자로 그리며, 격자선은 주형과 만나는 자리에서 끊겨 여백 틈을 남겨 곧은 선과 부드러운 필세가 교차하고 위쪽 양 모서리 칸에 대칭 별표가 들어가며, 색상은 사진을 따라 달라지되 휘장 전체를 밝고 회색기가 감도는 차분한 단색으로 통일해 옅은 바탕과 명도 대비를 또렷하게 세워 따뜻하고 고요하며 절제된 느낌을 냅니다. 중심축에 맞춰 좌우 대칭과 무게 균형을 이루고 아래쪽 한가운데 작은 묶음으로 모여, 빈 공간이 그림과 글자보다 훨씬 많고 둘레 여백이 넉넉하며 가장자리에 아무것도 닿지 않고 빈 바탕에 장식을 더하지 않습니다. 호의 열린 가운데에는 사진의 구체적인 사물·동작·장소를 적은 제목과 그 아래 자간을 넓힌 작은 영문 보조 단어를 두고, 위쪽 칸에는 세로선으로 나눈 아카이브 번호와 주석을 이미지마다 새로 넣으며, 글자 언어는 가리지 않되 중국어를 쓸 때는 간체로만 적고 감상은 쓰지 않아 사진의 정서를 따르는 명판 글씨 같은 응축된 건축 서예 미감을 이룹니다.",
+    "traits": [
+      "옅고 따뜻한 바탕의 단색 휘장",
+      "납작펜의 굵고 가는 추상 주형",
+      "주형에서 끊기는 가는 선 격자",
+      "위쪽 모서리 대칭 별표",
+      "가운데 작은 묶음과 넓은 여백",
+      "명판식 제목과 아카이브 주석"
+    ],
+    "good": [
+      "자세나 윤곽, 움직임이 분명한 단독 주체: 옆모습 인물, 몸을 말고 자는 고양이, 물 위를 미끄러지는 백조, 바람에 날리는 옷자락",
+      "곡선과 줄기 선이 뚜렷한 식물과 기물: 토기 화병의 마른 야자 잎, 말린 꽃, 라떼아트 커피잔, 소박한 도자기 주전자",
+      "구조가 간결하고 빛과 그림자 윤곽이 분명한 공간과 건축: 회반죽 아치 문, 얇은 커튼이 드리운 침실, 돌다리, 나선형 계단",
+      "흐르는 기복이 이어지는 자연의 결: 모래언덕 능선, 완만한 계단식 논밭, 잔잔한 물결, 겹쳐진 산자락"
+    ],
+    "poor": [
+      "사실적인 질감, 부드러운 그라데이션, 여러 색, 또는 아래쪽도 사진으로 두고 싶은 경우",
+      "사람이 많거나 배경이 어수선해 하나의 주체와 움직임을 추려 내기 어려운 장면",
+      "화면을 가득 채우거나 크게 그려 가장자리에 닿게 하거나 빈 바탕에 장식을 더하고 싶은 경우",
+      "서정적인 감상을 쓰고 싶거나, 가는 선 격자와 별표를 빼거나, 격자선이 주형을 그대로 가로지르게 하고 싶은 경우"
+    ]
+  },
+  "ar": {
+    "name": "شارة الخط الشبكي",
+    "tagline": "يختزل عنصر صورتك وحركته في شكل عريض السن بلون واحد، متداخل مع شارة شبكية رفيعة على أرضية دافئة فاتحة.",
+    "look": "يبقى النصف العلوي الصورة الفوتوغرافية كما التُقطت، بما فيها من أشياء وحركة ومكان. ويتحول النصف السفلي إلى شارة شبكية خطّية حديثة على أرضية دافئة فاتحة مسطّحة: يُختزل موضوع الصورة وحركتها في شكل تجريدي بقلم عريض السن، مرسوم بتعبئة مسطّحة أحادية اللون حادّة الحواف وضربات تتراوح بين السماكة والرقة إلى جانب شبكة مستطيلة بخطوط شعرية متساوية السماكة تنقطع تاركةً فراغاً سالباً كلما التقت بالشكل الرئيس فتتداخل الخطوط الصلبة مع الانسيابية، وتستقر علامتا نجمة متناظرتان في خليتي الزاويتين العلويتين؛ ويتبع اللون الصورة بدرجة موحّدة عالية الإضاءة مائلة إلى الرمادي بتباين واضح مع الأرضية الفاتحة، فتمنح إحساساً دافئاً وهادئاً ومعتدلاً. ويقوم التكوين على تناظر محوري وثقل متوازن في الوسط، مجتمعاً في كتلة مدمجة تشغل رقعة صغيرة في منتصف النصف السفلي، مع فراغ أوسع بكثير من الرسم والكتابة، وهوامش عريضة من كل جانب من دون أن يلامس شيء الحواف أو تُضاف أي زخارف إلى المساحة الفارغة. وفي فراغ القوس الأوسط يظهر عنوان يسمّي شيئاً أو فعلاً أو مكاناً محدداً من الصورة تحته كلمة إنجليزية صغيرة متباعدة الأحرف، وفي خلية علوية رمز أرشيف وملاحظة يفصل بينهما خط عمودي ويتجدّدان في كل صورة، والنص متاح بأي لغة وبالصينية المبسّطة عند استخدام الصينية، بلا عبارات وجدانية، كحروف اللوحات التعريفية التي تواكب مزاج الصورة في جمالية معمارية خطّية مركّزة.",
+    "traits": [
+      "شارة أحادية اللون على أرضية دافئة",
+      "شكل تجريدي بضربات قلم عريض",
+      "شبكة شعرية تنقطع عند الشكل",
+      "نجمتان متناظرتان في الزاويتين",
+      "كتلة وسطى مدمجة وهوامش واسعة",
+      "عنوان كاللوحة ورمز أرشيف علوي"
+    ],
+    "good": [
+      "عنصر منفرد واضح الوضع أو المحيط أو الحركة: بورتريه جانبي، قطة نائمة متكورة، بجعة تنساب على الماء، طرف ثوب تذروه الريح",
+      "نباتات وأوانٍ ذات انحناءات أو سيقان واضحة: سعفة نخيل مجففة في مزهرية فخارية، زهرة مجففة، فنجان قهوة برسم رغوة، إبريق خزفي سادة",
+      "مبانٍ ومساحات بسيطة ذات حدود ضوء وظل واضحة: مدخل مقوّس من الجص، غرفة نوم بستائر شفافة، جسر حجري صغير، درج حلزوني",
+      "مظاهر طبيعية ذات خطوط متموجة متكررة: حواف الكثبان الرملية، مدرجات زراعية هادئة، تموجات ماء ساكن، سفوح جبال متتالية"
+    ],
+    "poor": [
+      "طلب الواقعية الفوتوغرافية أو التدرجات الناعمة أو تعدد الألوان أو إبقاء النصف السفلي صورة",
+      "مشاهد مزدحمة بأشخاص كثر أو فوضى بصرية لا يبرز فيها عنصر واضح ولا حركة محددة",
+      "طلب رسم ضخم يملأ المساحة أو يلامس الحواف، أو إضافة زخارف في الفراغ المحيط",
+      "طلب عبارات وجدانية، أو حذف الشبكة الشعرية والنجمتين، أو تمرير خطوط الشبكة مباشرة فوق الشكل الرئيس"
+    ]
+  }
+}
